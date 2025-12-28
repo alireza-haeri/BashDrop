@@ -1,0 +1,15 @@
+bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+
+# BashDrop additions
+runtime/uploads/
+.DS_Store
+*.swp
+*~
+.vscode/
+.idea/
+.env
+node_modules/
