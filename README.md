@@ -22,13 +22,31 @@ sudo apt update && sudo apt install -y socat perl
 
 ## Quick Start
 
-1. Start the server:
+1. Start the server (recommended):
+
+```bash
+# Run the packaged executable from the repository root
+bin/bashdrop serve
+```
+
+You can also run the server directly with the script:
 
 ```bash
 bash scripts/serve.sh
 ```
 
 The server listens on port `8090` by default (see `core/config.sh`).
+
+### Install system-wide (optional)
+
+To make `bashdrop` available on your PATH:
+
+```bash
+sudo cp bin/bashdrop /usr/local/bin/bashdrop
+sudo chmod +x /usr/local/bin/bashdrop
+# then run
+bashdrop serve
+```
 
 2. Upload a file from your browser:
 
